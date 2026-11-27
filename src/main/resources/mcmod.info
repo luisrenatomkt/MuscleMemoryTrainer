@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "musclememorytrainer",
+    "name": "Muscle Memory Trainer",
+    "description": "Treinador de memória muscular, reflexos e habilidades de PvP para Minecraft 1.8.9. Cliente-side, apenas observa, treina e mede.",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "url": "",
+    "authorList": [],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
